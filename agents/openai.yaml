@@ -1,0 +1,6 @@
+interface:
+  display_name: "文件升版记录"
+  short_description: "根据前后版本文件生成质量体系升版记录"
+  default_prompt: "Use $file-revision-records to generate or update controlled document revision records from an old file path and a new file path."
+policy:
+  allow_implicit_invocation: true

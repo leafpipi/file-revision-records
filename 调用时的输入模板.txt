@@ -1,0 +1,6 @@
+用 file-revision-records skill 生成升版记录。
+旧版：F:\GitCode\xingjian_files\codex\2 程序文件\ GSY-CX-04 人力资源控制程序（2.1）
+新版：F:\GitCode\xingjian_files\codex\2 程序文件\ GSY-CX-04 人力资源控制程序（2.2） 
+发放部门：01,02,03,05,06  
+输出目录：F:\GitCode\xingjian_files\codex\记录测试
+更改原因：更新参考法规
